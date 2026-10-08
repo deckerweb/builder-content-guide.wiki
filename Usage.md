@@ -6,6 +6,15 @@ Builder Content Guide helps staff find the right editing location and understand
 
 **You do not need a guide for every content item.** Start with frequent maintenance tasks, common pitfalls and shared templates. Three clear instructions can already make a useful handover.
 
+## Contents
+
+- [Readers Find and edit content](#readers-find-and-edit-content)
+- [Three everyday tasks](#three-everyday-tasks)
+- [Administrators Set up the guide](#administrators-set-up-the-guide)
+- [Supported sources and limits](#supported-sources-and-limits)
+- [Troubleshooting](#troubleshooting)
+- [Handover and data](#handover-and-data)
+
 ## Readers Find and edit content
 
 1. Open **Find content** in WordPress admin. Your administrator may rename it, for example **Instructions**.
@@ -18,7 +27,7 @@ The guide does not modify originals or grant editing permissions. A copied guide
 
 ## Three everyday tasks
 
-![German demonstration website showing contact text, menu label and footer phone tasks](https://raw.githubusercontent.com/deckerweb/builder-content-guide/main/docs/images/everyday-tasks-de.jpg)
+![German demonstration website showing contact text, menu label and footer phone tasks](https://github.com/deckerweb/builder-content-guide/raw/main/docs/images/everyday-tasks-de.jpg)
 
 The screenshot shows the three tasks on the demonstration website. Its custom menu name is **Anleitung** (Instructions), and the guide text is German. Actual names and editing locations are chosen by your website administrator.
 
@@ -95,8 +104,6 @@ Administrators can add or find related guides at supported originals: content li
 - Bricks templates with existing builder permissions and GeneratePress Elements when the source is available.
 
 Support does not mean every item has a guide or every reader can edit it. Inactive builders, missing originals, trashed content and unsuitable themes may prevent an editing link. Saved references are preserved.
-
-Generic custom post types with ACF, Meta Box, JetEngine, ACPT or Pods, screenshot fields, a structured step editor with colored notices, dashboard widgets, a general frontend toolbar and WordPress command-palette integration are planned extensions, not part of 1.0.0.
 
 ## Troubleshooting
 
